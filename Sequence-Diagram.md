@@ -1,5 +1,5 @@
 # Sequence Diagram Image
-![RaindropDustSequenceDiagram](https://github.com/user-attachments/assets/19b03ecf-aad5-4c87-890e-e5921e54254b)
+![RaindropDustSequenceDiagram](https://github.com/user-attachments/assets/b4bb8d63-1383-4c60-98bf-0406f63a81e0)
 
 # Sequence Diagram Text
 ```
@@ -18,17 +18,17 @@ activate main.py
 main.py->FastAPI: routing
 activate FastAPI
 
-FastAPI->crud.py: get data
-activate crud.py
-
-crud.py->database.py: get the database local session
+FastAPI->database.py: get the database local session
 activate database.py
 
 database.py->*Session: Make
 Session->Session: yield Session
 activate Session
-crud.py<--database.py: yield Session
+FastAPI<--database.py: yield Session
 deactivate database.py
+
+FastAPI->crud.py: get data
+activate crud.py
 
 crud.py->Session: query
 activate Session
