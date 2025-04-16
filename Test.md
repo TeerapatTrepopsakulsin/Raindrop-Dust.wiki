@@ -39,10 +39,8 @@ To ensure the Raindrop-Dust application functions properly in displaying webpage
 
 ## Tools
 - Browser
-   - Chrome
-   - Firefox
-- Selenium
-- Postman
+   - Edge (via WebDriverManager)
+- Selenium WebDriver
 
 # Test Scenarios
 | Test ID    | Test Scenario                      | Description     | Preconditions    | Steps | Expected Result |
