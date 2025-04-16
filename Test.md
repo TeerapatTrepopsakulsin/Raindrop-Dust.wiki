@@ -37,24 +37,12 @@ To ensure the Raindrop-Dust application functions properly in displaying webpage
 - API Input Validation
 - Negative Testing
 
-## Test Items
-- Homepage
-- Product Listing Page
-- Product Detail Page
-- Shopping Cart
-- Checkout Process
-- User Registration/Login
-- Payment Gateway
-- Order History
-
 ## Tools
 - Browser
    - Chrome
    - Firefox
 - Selenium
 - Postman
-
-## Schedule
 
 # Test Scenarios
 | Test ID    | Test Scenario                      | Description     | Preconditions    | Steps | Expected Result |
