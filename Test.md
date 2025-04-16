@@ -94,7 +94,5 @@ To ensure the Raindrop-Dust application functions properly in displaying webpage
 | 14 | Submit `/forecast/1day` with a _limit_ and receive the correct data | The `/api` is opened | 1. Enter `/forecast/1day?limit=5` in the input<br>2. Press Enter<br>3. Observe the data response | API path: `/forecast/1day?limit=5` | The data is returned containing exactly 5 forecast, sorted from the farthest forecast with correct data | ??? | P/N |
 | 15 | Submit `/raw/secondary` with _limit and sort_ and receive the correct data | The `/api` is opened | 1. Enter `/raw/secondary?limit=3&sort=1` in the input<br>2. Press Enter<br>3. Observe the data response | API path: `/raw/secondary?limit=3&sort=1` | The data is returned containing exactly 3 raw, sorted from the most recent raw with correct data | ??? | P/N |
 
-
 # Defect Report
-
-# Test Summary Report 
+| ID | Summary | Description | Steps to Reproduce | Expected Result | Actual Result | Severity | Priority | Status | Attachments |
