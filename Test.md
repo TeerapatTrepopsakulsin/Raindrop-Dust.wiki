@@ -96,3 +96,5 @@ To ensure the Raindrop-Dust application functions properly in displaying webpage
 
 # Defect Report
 | ID | Summary | Description | Steps to Reproduce | Expected Result | Actual Result | Severity | Priority | Status | Attachments |
+|----|---------|-------------|--------------------|-----------------|---------------|----------|----------|--------|-------------|
+| 01 | ccccc | cccccccccc | cccccccccccccccccc | ccccccccccccc | ccccccccccc | ccccc | ccccccccccccccccc| CCCCCCcc |
