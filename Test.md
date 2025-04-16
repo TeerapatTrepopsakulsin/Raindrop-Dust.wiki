@@ -78,7 +78,9 @@ To ensure the Raindrop-Dust application functions properly in displaying webpage
 # Test Cases
 | Test ID    | Test Case Description   | Preconditions | Test Steps | Test Data | Expected Result | Actual Result | Status |
 |------------|-------------------------|---------------|------------|-----------|-----------------|---------------|--------|
-
+| 01 | Can open the Raindrop-Dust application home page | - Internet connection<br>- Application running<br>- The database is accessible | 1. Open a web browser<br>2. Enter the Raindrop-Dust URL<br>3. Press Enter | URL | The homepage loads successfully | ??? | P/N |
+| 02 | Can open `/predictive` | - Internet connection<br>- Application running<br>- The database is accessible | 1. Open a web browser<br>2. Enter `the Rain-drop URL/predictive`<br>3. Press Enter | URL/predictive | The Visualisation: Predictive tab loads successfully | ??? | P/N |
+| 03 | Can open `/dataset` | 
 
 # Defect Report
 
