@@ -1,6 +1,6 @@
 # Test Plan
 ## Objective
-To ensure the Raindrop-Dust application functions properly in presenting AQI data, rendering charts/tables, managing file downloads, and handling API input/output reliably.
+To ensure the Raindrop-Dust application functions properly in displaying webpages, presenting AQI data, rendering charts/tables, and handling API input/output reliably.
 
 ## In Scope
 - Page Accessibility
@@ -76,7 +76,9 @@ To ensure the Raindrop-Dust application functions properly in presenting AQI dat
 | 15 | Submit `/raw/secondary` with _limit and sort_ and receive the correct data | Verify that when enter `raw/secondary` with _limit and sort_ parameter, the `raw/secondary` endpoint is called with said parameters, and the API returns the correct data | The `/api` is opened | 1. Enter `/raw/secondary?limit=3&sort=1` in the input<br>2. Press Enter<br>3. Observe the data response | The data is returned containing exactly 3 raw, sorted from the most recent raw with correct data |
 
 # Test Cases
-| Test ID    | Test Case Description   | Preconditions           | Steps | Expected Result |
+| Test ID    | Test Case Description   | Preconditions | Test Steps | Test Data | Expected Result | Actual Result | Status |
+|------------|-------------------------|---------------|------------|-----------|-----------------|---------------|--------|
+
 
 # Defect Report
 
