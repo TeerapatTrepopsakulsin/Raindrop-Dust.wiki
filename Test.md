@@ -57,9 +57,11 @@ To ensure the Raindrop-Dust application functions properly in presenting AQI dat
 ## Schedule
 
 # Test Scenarios
-| Test ID    | Test Scenario                      | Description         | Steps | Expected Result |
-|------------|----------------------------|------------------------------|--------|------|
+| Test ID    | Test Scenario                      | Description     | Preconditions    | Steps | Expected Result |
+|------------|----------------------------|------------------------------|--------|------|------|
 | 01| Can open the Rain-drop application home page | Ensure the user can access the home page of the application (Visualisation: Descriptive tab) | - Internet connection<br>- Application running | 1. Open a web browser<br>2. Enter the Rain-drop URL<br>3. Press Enter | The homepage loads successfully |
+| 02 | Can open /predictive | Ensure the user can access /predictive (Visualisation: Predictive tab) | - Internet connection<br>- Application running | 1. Open a web browser<br>2. Enter the Rain-drop URL/predictive<br>3. Press Enter | The Visualisation: Predictive tab loads successfully |
+| 03 | Can open /dataset | Ensure the user can access /dataset (Data: Dataset tab) | - Internet connection<br>- Application running | 1. Open a web browser<br>2. Enter the Rain-drop URL/dataset<br>3. Press Enter | The Data: Dataset tab loads successfully |
 
 # Test Cases
 | Test ID    | Test Case Description   | Preconditions           | Steps | Expected Result |
