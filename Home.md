@@ -4,6 +4,7 @@ Welcome to the Raindrop-Dust wiki!
 
 ## Document list:
 * [[Installation]]
+* [[Class Diagram]]
 * [[Sequence Diagram]]
 * [[Use Cases Diagram]]
 * [Forecasting Model](https://colab.research.google.com/drive/1Mwp6ribzVylBudEEZ7SlP-s0JG_LLehF?authuser=1#scrollTo=bmxAK-jR5o46)
