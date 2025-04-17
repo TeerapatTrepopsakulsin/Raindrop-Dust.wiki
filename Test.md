@@ -31,11 +31,13 @@ To ensure the Raindrop-Dust application functions properly in displaying webpage
 - Backend performance
 - stress testing
 
-## Testing Types
+## Testing Techniques
 - Functional Testing
 - UI Testing
-- API Input Validation
+- Input Validation Testing
 - Negative Testing
+- Boundary Testing
+- Exploratory Testing
 
 ## Tools
 - Browser
