@@ -40,7 +40,7 @@ To ensure the Raindrop-Dust application functions properly in displaying webpage
 - Exploratory Testing
 
 ## Test Environment
-- OS: Windows 10 / Ubuntu 22.04
+- OS: Windows 11
 - Browser: Microsoft Edge
 - URL: `http://localhost:8501`
 - Tools: Python 3.11, Selenium WebDriver, WebDriverManager
