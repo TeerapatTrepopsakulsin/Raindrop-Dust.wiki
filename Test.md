@@ -43,8 +43,7 @@ To ensure the Raindrop-Dust application functions properly in displaying webpage
 - OS: Windows 11
 - Browser: Microsoft Edge
 - URL: `http://localhost:8501`
-- Tools: Python 3.11, Selenium WebDriver, WebDriverManager
-- Backend: MongoDB, FastAPI (assumed from API structure)
+- Tools: Python 3.11, unittest, Selenium WebDriver, WebDriverManager
 
 ## Test Schedule
 | Phase                       | Start Date  | End Date    | Duration |
