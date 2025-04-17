@@ -1,5 +1,3 @@
-# Test Plan
-
 ## Objective
 To ensure the Raindrop-Dust application functions properly in displaying webpages, presenting AQI data, rendering charts/tables, and handling API input/output reliably.
 
@@ -53,9 +51,7 @@ To ensure the Raindrop-Dust application functions properly in displaying webpage
 | Test Case Execution         | 16-04-2025  | 17-04-2025  | 2 days   |
 | Defect Logging and Re-testing | 17-04-2025  | 17-04-2025  | 1 day  |
 
-***
-
-# Test Scenarios
+## Test Scenarios
 | Test ID    | Test Scenario                      | Description     | Preconditions    | Steps | Expected Result |
 |------------|----------------------------|------------------------------|--------|------|------|
 | 01| Can open the Raindrop-Dust application home page | Ensure the user can access the home page of the application -> Visualisation: Current tab | - Internet connection<br>- Application running<br>- The database is accessible | 1. Open a web browser<br>2. Enter `http://localhost:8501/`<br>3. Press Enter | The homepage loads successfully |
@@ -74,9 +70,7 @@ To ensure the Raindrop-Dust application functions properly in displaying webpage
 | 14 | Submit `/raw/secondary` with _limit and sort_ and receive the correct data | Verify that when enter `raw/secondary` with _limit and sort_ parameter, the `raw/secondary` endpoint is called with said parameters, and the API returns the correct data | The `/api` is opened | 1. Enter `/raw/secondary?limit=3&sort=1` in the input<br>2. Press Enter<br>3. Observe the data response | The data is returned containing exactly 3 raw, sorted from the most recent raw with correct data |
 | 15 | Submit API endpoint with a boundary limit and get an empty list | Ensure the system can handle API endpoint with a boundary limit by returning an empty list | The `/api` is opened | 1. Enter `/data/summary/custom?start_date=2025-03-25&end_date=2025-03-25` in the input<br>2. Press Enter<br>3. Observe the data response | The data is returned with an empty list |
 
-***
-
-# Test Cases
+## Test Cases
 | Test ID    | Test Case Description   | Preconditions | Test Steps | Test Data | Expected Result | Actual Result | Status |
 |------------|-------------------------|---------------|------------|-----------|-----------------|---------------|--------|
 | 01 | Can open the Raindrop-Dust application home page | - Internet connection<br>- Application running<br>- The database is accessible | 1. Open a web browser<br>2. Enter `http://localhost:8501/`<br>3. Press Enter | URL: `http://localhost:8501` | The homepage loads successfully | The homepage loads successfully | Pass |
@@ -95,9 +89,7 @@ To ensure the Raindrop-Dust application functions properly in displaying webpage
 | 14 | Submit `/raw/secondary` with _limit and sort_ and receive the correct data | The `/api` is opened | 1. Enter `/raw/secondary?limit=3&sort=1` in the input<br>2. Press Enter<br>3. Observe the data response | API endpoint: `/raw/secondary?limit=3&sort=1` | The data is returned containing exactly 3 raw, sorted from the most recent raw with correct data | The data is returned containing exactly 3 raw, sorted from the most recent raw with correct data | Pass |
 | 15 | Submit API endpoint with a boundary limit and get an empty list | The `/api` is opened | 1. Enter `/data/summary/custom?start_date=2025-03-25&end_date=2025-03-25` in the input<br>2. Press Enter<br>3. Observe the data response | API endpoint: `/data/summary/custom?start_date=2025-03-25&end_date=2025-03-25` | The data is returned with an empty list | The Invalid API endpoint text shows up with no data response returned | Fail |
 
-***
-
-# Defect Report
+## Defect Report
 | ID | Summary | Description | Steps to Reproduce | Expected Result | Actual Result | Severity | Priority | Status | Attachments |
 |----|---------|-------------|--------------------|-----------------|---------------|----------|----------|--------|-------------|
 | 01 | Unsupposed Invalid API endpoint for default `/data/summary` | `/data/summary` with default parameters causes an unsupposed invalid API endpoint | 1. Enter `/data/summary` in the input<br>2. Press Enter<br>3. Observe the data response | The data is returned with correct data | The unsupposed invalid API endpoint occurs | Moderate | Medium | Resolved | ![image](https://github.com/user-attachments/assets/ba127bac-8b3e-4d58-b2a0-e86863192ad3) |
