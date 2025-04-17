@@ -39,10 +39,22 @@ To ensure the Raindrop-Dust application functions properly in displaying webpage
 - Boundary Testing
 - Exploratory Testing
 
-## Tools
-- Browser
-   - Edge (via WebDriverManager)
-- Selenium WebDriver
+## Test Environment
+- OS: Windows 10 / Ubuntu 22.04
+- Browser: Microsoft Edge
+- URL: `http://localhost:8501`
+- Tools: Python 3.11, Selenium WebDriver, WebDriverManager
+- Backend: MongoDB, FastAPI (assumed from API structure)
+
+## Test Schedule
+| Phase                       | Start Date  | End Date    | Duration |
+|-----------------------------|-------------|-------------|----------|
+| Test Plan Review            | 14-04-2025  | 14-04-2025  | 1 day    |
+| Test Case Design            | 15-04-2025  | 15-04-2025  | 1 day    |
+| Test Case Execution         | 16-04-2025  | 17-04-2025  | 2 days   |
+| Defect Logging and Re-testing | 17-04-2025  | 17-04-2025  | 1 day  |
+
+***
 
 # Test Scenarios
 | Test ID    | Test Scenario                      | Description     | Preconditions    | Steps | Expected Result |
@@ -62,6 +74,8 @@ To ensure the Raindrop-Dust application functions properly in displaying webpage
 | 13 | Submit `/forecast/1day` with a _limit_ and receive the correct data | Verify that when enter `/forecast/1day` with a _limit_ parameter, the `/forecast/1day` endpoint is called with said parameter, and the API returns the correct data | The `/api` is opened | 1. Enter `/forecast/1day?limit=5` in the input<br>2. Press Enter<br>3. Observe the data response | The data is returned containing exactly 5 forecast, sorted by chronological order with correct data |
 | 14 | Submit `/raw/secondary` with _limit and sort_ and receive the correct data | Verify that when enter `raw/secondary` with _limit and sort_ parameter, the `raw/secondary` endpoint is called with said parameters, and the API returns the correct data | The `/api` is opened | 1. Enter `/raw/secondary?limit=3&sort=1` in the input<br>2. Press Enter<br>3. Observe the data response | The data is returned containing exactly 3 raw, sorted from the most recent raw with correct data |
 
+***
+
 # Test Cases
 | Test ID    | Test Case Description   | Preconditions | Test Steps | Test Data | Expected Result | Actual Result | Status |
 |------------|-------------------------|---------------|------------|-----------|-----------------|---------------|--------|
@@ -79,6 +93,8 @@ To ensure the Raindrop-Dust application functions properly in displaying webpage
 | 12 | Submit `/data` with _start_date, end_date, skip, and limit_ and receive the correct data | The `/api` is opened | 1. Enter `/data?start_date=2025-04-01&end_date=2025-04-03&skip=0&limit=2`in the input<br>2. Press Enter<br>3. Observe the data response | API path: `/data?start_date=2025-04-01&end_date=2025-04-03&skip=0&limit=2` | The data is returned containing exactly 2 data between 2025-04-01 to 2025-04-03 with no skip, sorted from the most recent data with correct data | The data is returned containing exactly 2 data between 2025-04-01 to 2025-04-03 with no skip, sorted from the most recent data with correct data | Pass |
 | 13 | Submit `/forecast/1day` with a _limit_ and receive the correct data | The `/api` is opened | 1. Enter `/forecast/1day?limit=5` in the input<br>2. Press Enter<br>3. Observe the data response | API path: `/forecast/1day?limit=5` | The data is returned containing exactly 5 forecast, sorted by chronological order with correct data | The data is returned containing exactly 5 forecast, sorted by chronological order with correct data | Pass |
 | 14 | Submit `/raw/secondary` with _limit and sort_ and receive the correct data | The `/api` is opened | 1. Enter `/raw/secondary?limit=3&sort=1` in the input<br>2. Press Enter<br>3. Observe the data response | API path: `/raw/secondary?limit=3&sort=1` | The data is returned containing exactly 3 raw, sorted from the most recent raw with correct data | The data is returned containing exactly 3 raw, sorted from the most recent raw with correct data | Pass |
+
+***
 
 # Defect Report
 | ID | Summary | Description | Steps to Reproduce | Expected Result | Actual Result | Severity | Priority | Status | Attachments |
