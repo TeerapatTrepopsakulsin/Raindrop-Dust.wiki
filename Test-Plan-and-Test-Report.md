@@ -1,5 +1,7 @@
+# Test Plan
+
 ## Objective
-To ensure the Raindrop-Dust application functions properly in displaying webpages, presenting AQI data, rendering charts/tables, and handling API input/output reliably.
+To ensure the Raindrop Dust application functions properly in displaying webpages, presenting AQI data, rendering charts/tables, and handling API input/output reliably.
 
 ## In Scope
 - Page Accessibility
@@ -94,3 +96,39 @@ To ensure the Raindrop-Dust application functions properly in displaying webpage
 |----|---------|-------------|--------------------|-----------------|---------------|----------|----------|--------|-------------|
 | 01 | Unsupposed Invalid API endpoint for default `/data/summary` | `/data/summary` with default parameters causes an unsupposed invalid API endpoint | 1. Enter `/data/summary` in the input<br>2. Press Enter<br>3. Observe the data response | The data is returned with correct data | The unsupposed invalid API endpoint occurs | Moderate | Medium | Resolved | ![image](https://github.com/user-attachments/assets/ba127bac-8b3e-4d58-b2a0-e86863192ad3) |
 | 02 | Unsupposed Invalid API endpoint for `/data/summary/custom` with _start_date == end_date_ | `/data/summary/custom` with _start_date == end_date_ causes an unsupposed invalid API endpoint | 1. Enter `/data/summary/custom?start_date=2025-03-25&end_date=2025-03-25` in the input<br>2. Press Enter<br>3. Observe the data response | The data is returned with [] | The unsupposed invalid API endpoint occurs | Moderate | Medium | In Progress | ![image](https://github.com/user-attachments/assets/2b6ffb51-76a0-458c-b733-c9c8703f9a53) |
+
+***
+
+# Test Report
+
+Project Name: Raindrop Dust
+
+Tested By: Pattharamon D.
+
+Test Duration: 14 - 17 April 2025
+
+Environment:
+- Windows 11
+- Microsoft Edge
+- Localhost Server
+
+Test Summary:
+- Total Test Cases: 15
+- Passed: 14
+- Failed: 1
+- Pass Rate: 93.33 %
+
+Highlights:
+- Main pages loaded successfully (/, /descriptive, /dataset, /api).
+- AQI Line Chart and all tables (primary, secondary, hourly) functioned correctly.
+- Valid API inputs returned expected results with accurate filtering and sorting.
+- Invalid API inputs were mostly handled correctly with proper validation messages, except for an edge case on `/data/summary/custom`.
+
+Issues Found (Defects)
+| ID | Summary | Severity | Status |
+|----|---------|----------|--------|
+| 01 | Unsupposed Invalid API endpoint for default `/data/summary` | Moderate | Resolved |
+| 02 | Unsupposed Invalid API endpoint for `/data/summary/custom` with _start_date == end_date_ | Moderate | In Progress |
+
+Conclusion:
+The Raindrop-Dust application is stable and functionally complete, being usable for typical user flows. The minor issue of the edge case logic in `/data/summary/custom` has been identified and is being addressed.
