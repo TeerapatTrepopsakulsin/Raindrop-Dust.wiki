@@ -136,12 +136,7 @@ Test Duration: 14 - 17 April 2025
 ## Conclusion
 The Raindrop-Dust application is stable and functionally complete, being usable for typical user flows. The minor issue of the edge case logic in `/data/summary/custom` has been identified and is being addressed.
 
-
-## Automatic Test
-[Raindrop Dust Automatic Test](https://github.com/TeerapatTrepopsakulsin/Raindrop-Dust-Automatic-Test)
-
-## Presentation
-[Raindrop Dust Presentation](https://drive.google.com/file/d/1Xq88w0tLlcWIWMrA83p7SuaM0h9cMhVA/view?usp=sharing)
-
-## Documentation
-[Raindrop Dust Documentation](https://drive.google.com/file/d/1UCa80GuNc1PKIxTXWzpCmMnGhTQSII1C/view?usp=drive_link)
+## Links
+- Automatic Test: [Raindrop Dust Automatic Test](https://github.com/TeerapatTrepopsakulsin/Raindrop-Dust-Automatic-Test)
+- Presentation: [Raindrop Dust Presentation](https://drive.google.com/file/d/1Xq88w0tLlcWIWMrA83p7SuaM0h9cMhVA/view?usp=sharing)
+- Documentation: [Raindrop Dust Documentation](https://drive.google.com/file/d/1UCa80GuNc1PKIxTXWzpCmMnGhTQSII1C/view?usp=drive_link)
