@@ -100,9 +100,6 @@ To ensure the Raindrop Dust application functions properly in displaying webpage
 | 01 | Unsupposed Invalid API endpoint for default `/data/summary` | `/data/summary` with default parameters causes an unsupposed invalid API endpoint | 1. Enter `/data/summary` in the input<br>2. Press Enter<br>3. Observe the data response | The data is returned with correct data | The unsupposed invalid API endpoint occurs | Moderate | Medium | Resolved | ![image](https://github.com/user-attachments/assets/ba127bac-8b3e-4d58-b2a0-e86863192ad3) |
 | 02 | Unsupposed Invalid API endpoint for `/data/summary/custom` with _start_date == end_date_ | `/data/summary/custom` with _start_date == end_date_ causes an unsupposed invalid API endpoint | 1. Enter `/data/summary/custom?start_date=2025-03-25&end_date=2025-03-25` in the input<br>2. Press Enter<br>3. Observe the data response | The data is returned with [] | The unsupposed invalid API endpoint occurs | Moderate | Medium | In Progress | ![image](https://github.com/user-attachments/assets/2b6ffb51-76a0-458c-b733-c9c8703f9a53) |
 
-## Automatic Test
-[Raindrop Dust Automatic Test](https://github.com/TeerapatTrepopsakulsin/Raindrop-Dust-Automatic-Test)
-
 ***
 
 # Test Report
@@ -138,3 +135,13 @@ Test Duration: 14 - 17 April 2025
 
 ## Conclusion
 The Raindrop-Dust application is stable and functionally complete, being usable for typical user flows. The minor issue of the edge case logic in `/data/summary/custom` has been identified and is being addressed.
+
+
+## Automatic Test
+[Raindrop Dust Automatic Test](https://github.com/TeerapatTrepopsakulsin/Raindrop-Dust-Automatic-Test)
+
+## Presentation
+[Raindrop Dust Presentation](https://drive.google.com/file/d/1Xq88w0tLlcWIWMrA83p7SuaM0h9cMhVA/view?usp=sharing)
+
+## Documentation
+[Raindrop Dust Documentation](https://drive.google.com/file/d/1UCa80GuNc1PKIxTXWzpCmMnGhTQSII1C/view?usp=drive_link)
