@@ -30,6 +30,9 @@ To ensure the Raindrop Dust application functions properly in displaying webpage
 
 ## Out Of Scope
 - Backend performance
+- Security Testing
+- Stress Testing
+- Load Testing
 
 ## Testing Techniques
 - Functional Testing
@@ -54,10 +57,10 @@ To ensure the Raindrop Dust application functions properly in displaying webpage
 | Defect Logging and Re-testing | 17-04-2025  | 17-04-2025  | 1 day  |
 
 ## Test Scenarios
-| Test ID    | Test Scenario                      | Description     | Preconditions    | Steps | Expected Result |
+| Test ID    | Test Scenario                      | Description     | Preconditions    | Test Steps | Expected Result |
 |------------|----------------------------|------------------------------|--------|------|------|
 | 01| Can open the Raindrop-Dust application home page | Ensure the user can access the home page of the application -> Visualisation: Current tab | - Internet connection<br>- Application running<br>- The database is accessible | 1. Open a web browser<br>2. Enter `http://localhost:8501/`<br>3. Press Enter | The Visualisation: Current tab loads successfully |
-| 02 | Can open `/descriptive` | Ensure the user can access `/descriptive` -> Visualisation: Descriptive tab | - Internet connection<br>- Application running<br>- The database is accessible | 1. Open a web browser<br>2. Enter `localhost:8501/descriptive`<br>3. Press Enter | The Visualisation: Descriptive tab loads successfully |
+| 02 | Can open `/descriptive` | Ensure the user can access `/descriptive` -> Visualisation: Descriptive tab | - Internet connection<br>- Application running<br>- The database is accessible | 1. Open a web browser<br>2. Enter `http://localhost:8501/descriptive`<br>3. Press Enter | The Visualisation: Descriptive tab loads successfully |
 | 03 | Can open `/dataset` | Ensure the user can access `/dataset` -> Data: Dataset tab | - Internet connection<br>- Application running<br>- The database is accessible | 1. Open a web browser<br>2. Enter `http://localhost:8501/dataset`<br>3. Press Enter | The Data: Dataset tab loads successfully |
 | 04 | Can open `/api` | Ensure the user can access `/api` -> API: API tab | - Internet connection<br>- Application running<br>- The database is accessible | 1. Open a web browser<br>2. Enter `http://localhost:8501/api`<br>3. Press Enter | The API: API tab loads successfully |
 | 05 | View and interact with the AQI Line Chart | Check the visibility and dynamic interactions of the AQI line chart | The `/descriptive` is opened | 1. Observe the chart<br>2. Adjust the chart size<br>3. Observe the chart update | AQI chart is visible and responds correctly to the change |
