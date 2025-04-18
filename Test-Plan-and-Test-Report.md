@@ -107,28 +107,28 @@ Tested By: Pattharamon D.
 
 Test Duration: 14 - 17 April 2025
 
-Environment:
+## Environment
 - Windows 11
 - Microsoft Edge
 - Localhost Server
 
-Test Summary:
+## Test Summary
 - Total Test Cases: 15
 - Passed: 14
 - Failed: 1
 - Pass Rate: 93.33 %
 
-Highlights:
+## Highlights
 - Main pages loaded successfully (/, /descriptive, /dataset, /api).
 - AQI Line Chart and all tables (primary, secondary, hourly) functioned correctly.
 - Valid API inputs returned expected results with accurate filtering and sorting.
 - Invalid API inputs were mostly handled correctly with proper validation messages, except for an edge case on `/data/summary/custom`.
 
-Issues Found (Defects)
+## Issues Found (Defects)
 | ID | Summary | Severity | Status |
 |----|---------|----------|--------|
 | 01 | Unsupposed Invalid API endpoint for default `/data/summary` | Moderate | Resolved |
 | 02 | Unsupposed Invalid API endpoint for `/data/summary/custom` with _start_date == end_date_ | Moderate | In Progress |
 
-Conclusion:
+## Conclusion
 The Raindrop-Dust application is stable and functionally complete, being usable for typical user flows. The minor issue of the edge case logic in `/data/summary/custom` has been identified and is being addressed.
