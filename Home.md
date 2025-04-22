@@ -8,6 +8,7 @@ Welcome to the Raindrop-Dust wiki!
 * [[Sequence Diagram]]
 * [[Use Cases Diagram]]
 * [[Micropython]]
+* [[Data Insertion]]
 * [[Database Processing]]
 * [Forecasting Model](https://colab.research.google.com/drive/1Mwp6ribzVylBudEEZ7SlP-s0JG_LLehF?authuser=1#scrollTo=bmxAK-jR5o46)
 * [[Test Plan and Test Report]]
