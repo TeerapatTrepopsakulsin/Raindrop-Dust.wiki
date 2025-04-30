@@ -1,5 +1,5 @@
 # Google Colab
-* [Forecasting Model](https://colab.research.google.com/drive/1Mwp6ribzVylBudEEZ7SlP-s0JG_LLehF?authuser=1#scrollTo=bmxAK-jR5o46) (Data Pre-Processing & SVR)
+* [Forecasting Model](https://colab.research.google.com/drive/1Mwp6ribzVylBudEEZ7SlP-s0JG_LLehF?usp=sharing) (Data Pre-Processing & SVR)
 # Presentation
 ## Slide
 - [Presentation Slide](https://www.canva.com/design/DAGl23E9HOY/bJYgQUa1SjxW4GnNaamNoA/edit)
